@@ -4,73 +4,13 @@ from urllib.parse import urlencode
 from pathlib import Path
 
 # Configuration
-KEY = "f10c30"  # Your ScreenshotMachine API key
-BASE_URL = "https://9000-firebase-studio-1764098159606.cluster-oe5pskshnfducslpwllk6difqk.cloudworkstations.dev"  # Base URL without trailing slash
+KEY = "your_api_key_here"  # Your ScreenshotMachine API key
+BASE_URL = "your_base_url_here"  # Base URL without trailing slash
 
 # Array of paths to capture
 # Examples: ["/", "/signup", "/login", "/dashboard", "/profile", "/settings"]
 # Will be combined with BASE_URL to create full URLs like: BASE_URL/signup, BASE_URL/login
-PATHS = [
-  "/",
-  "/login",
-  "/login/otp",
-  "/signup",
-  "/signup/otp",
-  "/dashboard",
-  "/shifts",
-  "/shifts/scan",
-  "/earnings",
-  "/checklist",
-  "/checklist/account",
-  "/checklist/bank-account",
-  "/checklist/roles",
-  "/checklist/verification/certification",
-  "/checklist/verification/equipment",
-  "/checklist/verification/uniform",
-  "/checklist/verification/wages-forms",
-  "/checklist/work/area",
-  "/checklist/work/schedule",
-  "/profile",
-  "/profile/account",
-  "/profile/account/address",
-  "/profile/account/email",
-  "/profile/account/emergency-contact",
-  "/profile/account/emergency-contact/edit/[id]",
-  "/profile/account/full-name",
-  "/profile/account/inclusive",
-  "/profile/account/mobility",
-  "/profile/account/phone-number",
-  "/profile/bank-account",
-  "/profile/bank-account/account-details",
-  "/profile/bank-account/billing-address",
-  "/profile/benefits",
-  "/profile/benefits/[benefitType]",
-  "/profile/benefits/new-request",
-  "/profile/help",
-  "/profile/help/contact",
-  "/profile/help/faq",
-  "/profile/help/terms",
-  "/profile/roles",
-  "/profile/roles/edit/[id]",
-  "/profile/verification",
-  "/profile/verification/certification",
-  "/profile/verification/certification/upload/[id]",
-  "/profile/verification/equipment",
-  "/profile/verification/equipment/[role]",
-  "/profile/verification/equipment/upload/[id]",
-  "/profile/verification/live-photo",
-  "/profile/verification/uniform",
-  "/profile/verification/uniform/[role]",
-  "/profile/verification/uniform/upload/[id]",
-  "/profile/verification/wages-forms",
-  "/profile/verification/wages-forms/edd",
-  "/profile/verification/wages-forms/i9",
-  "/profile/verification/wages-forms/offer-letter",
-  "/profile/verification/wages-forms/w4",
-  "/profile/work",
-  "/profile/work/area",
-  "/profile/work/schedule"
-]
+PATHS = [ <your_paths_here>]
 
 # Screenshot dimension in format "WIDTHxHEIGHT"
 # Common examples:
